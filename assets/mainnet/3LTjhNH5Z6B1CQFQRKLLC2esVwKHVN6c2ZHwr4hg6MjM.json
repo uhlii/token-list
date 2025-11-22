@@ -1,0 +1,9 @@
+{
+  "chainId": 101,
+  "address": "3LTjhNH5Z6B1CQFQRKLLC2esVwKHVN6c2ZHwr4hg6MjM",
+  "symbol": "WORM",
+  "name": "Wormcoin",
+  "decimals": 9,
+  "logoURI": "https://gateway.pinata.cloud/ipfs/bafkreiettpqhko2n2wqhflhweiz5geqhwnxzfqxaenyiqiqll3yq5zxb2y",
+  "tags": ["meme", "fun"],
+}
